@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #343a40; /* dark */
+  background-color: #f8f9fa; /* light */
+}
+
+/* Custom styles for active NavLink */
+.nav-link-active {
+  @apply text-primary font-semibold border-b-2 border-primary;
+}
+
+/* Base styles for sections */
+.section-padding {
+  @apply py-16 md:py-24 px-4 sm:px-6 lg:px-8;
+}
+
+/* Utility for visually hidden but accessible content */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
